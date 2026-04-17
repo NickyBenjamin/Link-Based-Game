@@ -1,58 +1,347 @@
 {
-    "Title": "Campus Life on the West Side",
-    "Credits": "Created by Adam Smith (amsmith@ucsc.edu).",
-    "InitialLocation": "Kresge",
+    "Title": "The Dungeon",
+    "Credits": "Created by Nicky Benjamin (nibenjam@ucsc.edu).",
+    "InitialLocation": "The Mouth of the Cave",
     "Locations": {
-        "Kresge": {
-            "Body": "This is Kresge College, lots of nice trees.",
+        "The Mouth of the Cave": {
+            "Body": "Before you lays the entrance to the mythical Dungeon, whose whose various traps, puzzles, and pitfalls have felled even the most skilled of adventurers. It is said that at the heart of the dungeon lies an enchanted relic with untold magical power.",
             "Choices": [
                 {
-                    "Text": "South",
-                    "Target": "Porter"
-                }
-            ]
-        },
-        "Porter": {
-            "Body": "This is Porter College, the trees are nice here too.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Kresge"
+                    "Text": "Enter",
+                    "Target": "Enter"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Rachel Carson"
+                    "Text": "Leave",
+                    "Target": "Leave"
                 }
             ]
         },
-        "Rachel Carson": {
-            "Body": "Rachel Carson College, more sun and fewer trees.",
+        "Enter": {
+            "Body": "You walk into the mouth of the cave, and soon you've been plunged into darkness. Walking further still, you light a torch, when you feel a strong hand on your chest. \n\"Hello, traveler,\" a voice creaks like old oak. \n\"If it is passage that you seek, first you must answer my riddles three!\"",
             "Choices": [
                 {
-                    "Text": "North",
-                    "Target": "Porter"
+                    "Text": "Attempt the riddles",
+                    "Target": "The old crone's riddles"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Oakes"
+                    "Text": "Flee the cave",
+                    "Target": "Leave"
                 }
             ]
         },
-        "Oakes": {
-            "Body": "Oakes College, even the buildings have tree bark on them.",
+        "Leave": {
+            "Body": "Deciding the Dungeon's challenges are perhaps too cunning for you, you leave and go home to live out the rest of your days wondering what could've been..."
+        },
+        "Death": {
+            "Body": "The Dungeon claims another victim..."
+        },
+        "Wrong!": {
+            "Body": "\"Wrong!\" The crone cackles with laughter.\"Wrong! Wrong! Wrong!\"",
+            "Choices": [ 
+                {
+                    "Text": "Die a horrible death",
+                    "Target": "Death"
+                }
+            ]
+        },
+        "The old crone's riddles": {
+            "Body": "\"So you've chosen the riddles...\" The old crone laughs, but nothing's funny. \n\"What always runs but never walks. Often murmurs, never talks. Has a bed but never sleeps. An open mouth that never eats?\"",
             "Choices": [
                 {
-                    "Text": "North",
-                    "Target": "Rachel Carson"
+                    "Text": "Uhhh",
+                    "Target": "Wrong!"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Beyond"
+                    "Text": "Electricity?",
+                    "Target": "Wrong!"
+                },
+                {
+                    "Text": "Time?",
+                    "Target": "Wrong!"
+                },
+                {
+                    "Text": "A river?",
+                    "Target": "The crone's second riddle"
                 }
             ]
-        },
-        "Beyond": {
-            "Body": "Grass, don't forget to check for ticks!"
-        }
+    },
+    "The crone's second riddle": {
+            "Body": "\"You solved that one, eh..?\" She strokes her chin with her grimy claws. \n\"But can you tell me the derivative of (8x^2)/(4x+2)?\"",
+            "Choices": [
+                {
+                    "Text": "4",
+                    "Target": "Wrong!"
+                },
+                {
+                    "Text": "2x",
+                    "Target": "Wrong!"
+                },
+                {
+                    "Text": "(8x^2+8x)/(2x+1)^2",
+                    "Target": "Nerd!"
+                },
+                
+                {
+                    "Text": "Push past her",
+                    "Target": "The hallway"
+                }
+            ]
+    }, 
+    "Nerd!": {
+            "Body": "\"Nerd!\" The crone shrieks. \nUh oh...",
+            "Choices": [
+                {
+                    "Text": "Die a horrible death",
+                    "Target": "Death"
+                }
+            ]
+    }, 
+    "The hallway": {
+            "Body": "You push past the old lady and she falls to the floor. The door behind her, now unguarded, leads to a long hallway of paved cobblestone.",
+            "Choices": [
+                {
+                    "Text": "Go down the hall",
+                    "Target": "The three doors"
+                }
+            ]
+    },
+     "The three doors": {
+            "Body": "Here is a room with three doors.",
+            "Choices": [
+                {
+                    "Text": "Enter door one",
+                    "Target": "Door 1"
+                },
+                {
+                    "Text": "Enter door two",
+                    "Target": "Door 2"
+                },
+                {
+                    "Text": "Enter door three",
+                    "Target": "Door 3"
+                }
+            ]    
+    },
+        "Door 1": {
+            "Body": "Here is what seems to be the ruins of some kind of a storage room. Broken cabinets and cupboards line the walls, piles of wood scraps litter the room from something that must've torn this place apart.",
+            "Choices": [
+                {
+                    "Text": "Search the cabinets",
+                    "Target": "Cabinets"
+                },
+                {
+                    "Text": "Search the cupboards",
+                    "Target": "Cupboards"
+                },
+                {
+                    "Text": "Search the scrap piles",
+                    "Target": "Scrap"
+                },
+                {
+                    "Text": "Leave this room",
+                    "Target": "The three doors"
+                }
+            ]
+    },
+        "Cabinets": {
+            "Body": "The cabinets are run down, broken, and worst of all: empty.",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "Door 1"
+                }
+            ]
+    },
+        "Cupboards": {
+            "Body": "The cupboards have been slashed to pieces. You catch a glint of something shiny: a key!",
+            "Choices": [
+                {
+                    "Text": "Take the key",
+                    "Target": "Door 1",
+                    "Item": "Key"
+                }
+            ]
+    },
+        "Scrap": {
+            "Body": "Something about the piles of wood scraps called to you. You inspect them closer, squinting. \"Yup,\" you say. \"Looks like a scrap of wood to me.\"",
+            "Choices": [
+                {
+                    "Text": "Take a hunk of wood",
+                    "Target": "Door 1",
+                    "Item": "Scrap"
+                }
+            ]
+    },
+        "Door 2": {
+            "Body": "The room is empty, save for a lever on the far wall. You move to approach it and stop, noticing a series of pressure plates on the floor. You must be careful.",
+            "Choices": [
+                {
+                    "Text": "Step to the left",
+                    "Target": "Explode"
+                },
+                {
+                    "Text": "Step to the center",
+                    "Target": "The lever"
+                },
+                {
+                    "Text": "Step to the right",
+                    "Target": "Explode"
+                }
+            ]
+    },
+        "Explode": {
+            "Body": "The pressure plate explodes under your feet!",
+            "Choices": [
+                {
+                    "Text": "Die a horrible death",
+                    "Target": "Death"
+                }
+            ]
+    },
+    "The lever": {
+            "Body": "You make it across the pressure plates, and eye the only other thing in this room: the lever.",
+            "Choices": [
+                {
+                    "Text": "Pull the lever",
+                    "Target": "You pull the lever",
+                    "Item": "Lever"
+                }
+            ]
+    },
+    "You pull the lever": {
+            "Body": "A horrible grinding noise erupts as the floor starts shifting. The pressure plates have changed locations!",
+            "Choices": [
+                {
+                    "Text": "Step to the left",
+                    "Target": "Survive"
+                },
+                {
+                    "Text": "Step to the center",
+                    "Target": "Explode"
+                },
+                {
+                    "Text": "Step to the right",
+                    "Target": "Explode"
+                }
+            ]
+    },
+    "Survive": {
+            "Body": "You make it across alive!",
+            "Choices": [
+                {
+                    "Text": "Go back to the hallway",
+                    "Target": "The three doors"
+                }
+            ]
+    },
+    "Door 3": {
+            "Body": "The room is an empty mess, save for a locked door on the far wall.",
+            "Choices": [
+                {
+                    "Text": "Leave this room",
+                    "Target": "The three doors"
+                }
+                
+            ]
+    },
+    "The relic room": {
+            "Body": "In this room, the relic sits atop a pedastal, golden and gleaming with magical power. On the wall behind it lies a door.",
+            "Choices": [
+                {
+                    "Text": "Leave this room",
+                    "Target": "The three doors"
+                },
+                {
+                    "Text": "Take the idol",
+                    "Target": "Trap!"
+                },
+                {
+                    "Text": "Open the door",
+                    "Target": "The long hallway"
+                }
+                
+            ]
+    },
+    "The relic room2": {
+            "Body": "In this room, the relic sits atop a pedastal, golden and gleaming with magical power. On the wall behind it lies a door.",
+            "Choices": [
+                {
+                    "Text": "Leave this room",
+                    "Target": "The three doors"
+                },
+                {
+                    "Text": "Take the idol",
+                    "Target": "Trap!"
+                },
+                {
+                    "Text": "Open the door",
+                    "Target": "The long hallway"
+                }
+                
+            ]
+    },
+    
+    "The long hallway": {
+            "Body": "In this room, a long hallway stretches out into darkness. Even with a lit torch, you can't see what lies at the end.",
+            "Choices": [
+                {
+                    "Text": "Leave this room",
+                    "Target": "The relic room"
+                }
+            ]
+    },
+    "Trap!": {
+            "Body": "The weighted plate rises with a clunk, setting various mechanical things into motion. You look around in terror as spikes fall from the ceiling!",
+            "Choices": [
+                {
+                    "Text": "Die a horrible death",
+                    "Target": "Death"
+                }
+                
+            ]
+    },
+    "Trap disarmed": {
+            "Body": "You switch the idol with wood scrap, and it... works! No traps go off.",
+            "Choices": [
+                {
+                    "Text": "Escape gleefully",
+                    "Target": "Escape?"
+                }
+                
+            ]
+    },
+    "Escape?": {
+            "Body": "You open the door to the long, dark hallway ahead and start running. Sure enough, pretty soon you hear a clunking noise, and then a massive slam as a boulder begins chasing you!",
+            "Choices": [
+                {
+                    "Text": "Run!",
+                    "Target": "Run"
+                }
+                
+            ]
+    },
+    "Run": {
+            "Body": "Fleeing for your life, you sprint away from the boulder as fast as you can! It tumbles after you, nearing ever closer, when... is that the door?",
+            "Choices": [
+                {
+                    "Text": "Let the boulder roll over you",
+                    "Target": "Death"
+                }
+                
+            ]
+    },
+    "Locked2": {
+            "Body": "It's locked...",
+            "Choices": [
+                {
+                    "Text": "Die a horrible death",
+                    "Target": "Death"
+                }
+                
+            ]
+    },
+    "Win": {
+            "Body": "It's unlocked! You fling yourself out the door, a secret exit to the Dungeon, and bask in the safety of the sunlight as the boulder bounds past. You Win!"
     }
+}
 }
